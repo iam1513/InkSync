@@ -1,0 +1,7 @@
+class crudRepo {
+
+    async create() {
+
+    }
+
+};
